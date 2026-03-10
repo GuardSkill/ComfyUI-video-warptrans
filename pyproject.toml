@@ -1,0 +1,23 @@
+[project]
+name = "comfyui-video-warptrans"
+description = "Beat-synced flashback video generator with optical flow morphing — warp between original/edited image pairs in sync with music beats"
+version = "1.0.0"
+license = {file = "LICENSE"}
+classifiers = [
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "opencv-python-headless>=4.5.0",
+    "librosa>=0.10.0",
+    "numpy>=1.24.0",
+]
+
+[project.urls]
+Repository = "https://github.com/GuardSkill/ComfyUI-video-warptrans"
+"Bug Tracker" = "https://github.com/GuardSkill/ComfyUI-video-warptrans/issues"
+
+[tool.comfy]
+PublisherId = "guardskill"
+DisplayName = "Video WarpTrans"
+Icon = ""
+includes = []
